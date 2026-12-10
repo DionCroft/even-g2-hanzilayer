@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+release/
+coverage/
+.env
+.env.local
+*.log
+*.ehpk

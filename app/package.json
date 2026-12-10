@@ -1,0 +1,16 @@
+{
+  "name": "hanzi-layer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node -e \"console.log('No automated tests yet: planning scaffold only.')\""
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.21"
+  }
+}
